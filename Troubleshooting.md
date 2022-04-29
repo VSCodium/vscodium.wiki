@@ -11,5 +11,5 @@ You can right-click the App and choose `Open`.
 The following command will remove the quarantine attribute.
 
 ```
-sudo xattr -r -d com.apple.quarantine /Applications/VSCodium.app
+xattr -r -d com.apple.quarantine /Applications/VSCodium.app
 ```
