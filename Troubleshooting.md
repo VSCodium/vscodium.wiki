@@ -1,5 +1,15 @@
 ## Linux
 
+#### fonts showing up as rectangles
+
+The following command should help:
+
+```
+rm -rf ~/.cache/fontconfig 
+rm -rf ~/snap/codium/common/.cache
+fc-cache -r
+```
+
 #### *graphical artifacts*
 
 You can try the command `rm -rf .config/VSCodium/GPUCache` to clear some chromium cache.
