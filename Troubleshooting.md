@@ -1,3 +1,9 @@
+## Linux
+
+#### *graphical artifacts*
+
+You can try the command `rm -rf .config/VSCodium/GPUCache` to clear some chromium cache.
+
 ## macOS
 
 Since the App is signed with self-signed certificate, on the first launch, you might see the following messages:
