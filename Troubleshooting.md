@@ -1,6 +1,6 @@
 ## Linux
 
-#### fonts showing up as rectangles
+#### *Fonts showing up as rectangles*
 
 The following command should help:
 
@@ -10,9 +10,18 @@ rm -rf ~/snap/codium/common/.cache
 fc-cache -r
 ```
 
-#### *graphical artifacts*
+#### *How do I fix rendering glitches such as text and/or the entire interface not appearing?*
 
-You can try the command `rm -rf .config/VSCodium/GPUCache` to clear some chromium cache.
+You have likely encountered [a bug in Chromium and Electron](microsoft/vscode#190437) when compiling Mesa shaders, which has affected all VSCode and VSCodium versions for Linux distributions since 1.82.  The current workaround is to delete the GPU cache as follows:
+
+```bash
+rm -rf ~/.config/VSCodium/GPUCache
+```
+
+or for **flatpak**:
+```
+rm -rf ~/.var/app/com.vscodium.codium/config/VSCodium/GPUCache
+```
 
 ## macOS
 
